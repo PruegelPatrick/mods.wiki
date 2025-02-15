@@ -9,4 +9,4 @@ Mit bunten Gewändern prunken sie, gleich fahrenden Schaustellern, und aus leder
 
 Und so ziehet er weiter, von Markt zu Markt, von Burg zu Burg, ein fahrender Händler der Hoffnung, doch in Wahrheit ein Dieb am Leid der Menschen. Drum hütet euch, fromme Seelen, vor dem falschen Segen solcher Gaukler, auf dass ihr nicht mit leerem Beutel und kränkerem Leibe denn zuvor dastehet!
 
-![Alrick](<a href='https://www.minecraftskins.com/uploads/skins/2023/10/24/byzantine-trader--remixed--22068070.png?v769'>Byzantine Trader (remixed)<br /><img src='https://www.minecraftskins.com/uploads/skins/2023/10/24/byzantine-trader--remixed--22068070.png?v769' alt='Byzantine Trader (remixed)' border='0' /></a>)
+![image](https://github.com/user-attachments/assets/f5b019e7-5674-4723-adcb-4fe0b06793a8)
