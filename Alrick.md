@@ -1,5 +1,6 @@
 Das ist die Geschichte von Alrick, dem Quacksalber des Dorfes.
 
+### Beschreibung:
 
 Von dem Quacksalber und seinen fragwürdigen Künsten
 
@@ -10,3 +11,8 @@ Mit bunten Gewändern prunken sie, gleich fahrenden Schaustellern, und aus leder
 Und so ziehet er weiter, von Markt zu Markt, von Burg zu Burg, ein fahrender Händler der Hoffnung, doch in Wahrheit ein Dieb am Leid der Menschen. Drum hütet euch, fromme Seelen, vor dem falschen Segen solcher Gaukler, auf dass ihr nicht mit leerem Beutel und kränkerem Leibe denn zuvor dastehet!
 
 ![image](https://github.com/user-attachments/assets/f5b019e7-5674-4723-adcb-4fe0b06793a8)
+
+
+
+### Gebäude:
+
