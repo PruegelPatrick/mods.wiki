@@ -20,4 +20,6 @@ Und so ziehet er weiter, von Markt zu Markt, von Burg zu Burg, ein fahrender Hä
 Alrick wohnt am Fluss des Dorfes. Er besitzt ein L-förmiges Gebäude mit einem Spitzhut-Steindach. Er verkauft in seinem Haus die selbsthergestellten Tränke und Tropfen.
 In seinem Turm befindet sich sein Schlafzimmer, seine Braustation und eine Dachterrasse. Im Eck des Ls befindet sich ein Verkaufstisch und einige Regale. Dort kam man für ein Emerald, ein zufälliges Item erhalten. Der meiste Loot ist Müll wohingegen mit einer seltenen Chance ein teurer Gegenstand zu erhalten.
 
+![image](https://github.com/user-attachments/assets/c0d73ddb-af77-45d4-a416-901a634257d5)
+
 
