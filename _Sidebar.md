@@ -1,4 +1,4 @@
-Hier sollen alle Geschichten des Dorfes gesammelt werden.
+Hier sollen alle Geschichten des Dorfes gesammelt werden:
 
 
 ***
@@ -6,11 +6,13 @@ Lore
 ***
 
 
+
 ***
-Charakter
+Charakter:
 ***
 
 [Alrick - Der Quacksalber](https://github.com/PruegelPatrick/mods/wiki/Alrick)
+
 
 ***
 Gebäude
