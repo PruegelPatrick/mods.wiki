@@ -1,0 +1,1 @@
+Das ist das Wiki für den Club der Banger
