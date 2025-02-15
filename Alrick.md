@@ -1,5 +1,6 @@
 Das ist die Geschichte von Alrick, dem Quacksalber des Dorfes.
 
+***
 ### Beschreibung:
 
 Von dem Quacksalber und seinen fragwürdigen Künsten
@@ -13,6 +14,8 @@ Und so ziehet er weiter, von Markt zu Markt, von Burg zu Burg, ein fahrender Hä
 ![image](https://github.com/user-attachments/assets/f5b019e7-5674-4723-adcb-4fe0b06793a8)
 
 
-
+***
 ### Gebäude:
+
+
 
