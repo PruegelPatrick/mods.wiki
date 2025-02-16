@@ -1,11 +1,12 @@
 ***
-
 ## Beschreibung:
-Das Headquater ist das Clubhaus der Oligarchen der Stadt. Ihr Einfluss über5schreitet die Grenzen der Wirtschaft und racken sich in die Politik und die Geschechnisse des Königs. Als Statussymbol ihres Einflusses soll das Headquater ein Prunkstück sein.
+Das Headquater ist das Clubhaus der Oligarchen der Stadt. Ihr Einfluss über5schreitet die Grenzen der Wirtschaft und racken sich in die Politik und die Geschehnisse des Königs. Als Statussymbol ihres Einflusses soll das Headquater ein Prunkstück sein.
+
+![image](https://github.com/user-attachments/assets/48a44295-1657-4da4-a1e4-0c0ce131e610)
+
 
 
 ***
-
 ## Benötige Räume:
  * Gemächer der Gründer:
 > * Jeder der Urgründer soll einen Rückzugsort erhalten. 
