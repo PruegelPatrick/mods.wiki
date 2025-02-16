@@ -14,5 +14,12 @@ Das Headquater ist das Clubhaus der Oligarchen der Stadt. Ihr Einfluss über5sch
 > * Alle Arten an Veranstaltungen (Bälle, Sitzungen, Krisenbesprechungen) finden in diesem Raum statt.
 > * Großer Raum mit einer halbrunden Kuppel.
 > *
-
-
+ * Trainingsraum:
+> * Soll verwendet werden für Erprobung von Waffen, Ausrüstung, und Magie sowie die Vorbereitung auf den Ernstfall
+> * Dazugehörig ist ein
+> > * Waffenkeller
+> > * Rüstungshalle
+> > * Schmiede
+> > * Verzauberungen
+ * Wintergarten:
+> *
