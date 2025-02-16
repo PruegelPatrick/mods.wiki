@@ -17,7 +17,7 @@
 ***
 ## Gebäude
 
-[https://github.com/PruegelPatrick/mods/wiki/Das-Headquater](Das Headquater)
+[Das Headquater](https://github.com/PruegelPatrick/mods/wiki/Das-Headquater)
 ***
 
 
