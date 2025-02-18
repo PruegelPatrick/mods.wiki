@@ -11,7 +11,7 @@
 ***
 ## Charakter:
 
-[Alrick - Der Quacksalber](https://github.com/PruegelPatrick/mods/wiki/Alrick)
+[Alrick - Der Quacksalber](https://github.com/PruegelPatrick/mods/wiki/Alrick-%E2%80%90-Der-Quacksalber)
 
 
 ***
